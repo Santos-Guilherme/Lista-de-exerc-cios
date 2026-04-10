@@ -6,7 +6,7 @@ public class JogoDaVelha {
         Scanner scanner = new Scanner(System.in);
         Random random = new Random();
         
-        System.out.println("Bem-vindo ao Jogo da Velha Interativo!");
+        System.out.println("Bem-vindo ao Jogo da Velha!");
         
 
         char simboloHumano;
@@ -87,7 +87,7 @@ public class JogoDaVelha {
         }
 
 
-        System.out.println("Criado por Diego Guilherme Henrique dos Santos");
+        System.out.println("Criado por Guilherme Henrique dos Santos");
         
         scanner.close();
     }
